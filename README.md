@@ -23,6 +23,7 @@ linux/                  runs in ~/resq on the board (outside App Lab)
 audio/                  voice prompts (microSD) + generator script
 HANDOFF.md              full project context, current status, open issues (read first)
 docs/
+  ResQ_documentation.pdf  full documentation (overview, wiring, setup, usage, troubleshooting)
   schematic.svg/.png    wiring diagram
   wiring.md             pin map and wiring notes
   setup.md              installation on the UNO Q (also after a reflash)
