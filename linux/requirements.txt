@@ -1,0 +1,5 @@
+# ResQ Linux side (run in ~/.venv on the UNO Q)
+numpy
+opencv-python-headless
+ai-edge-litert            # TFLite runtime for MoveNet (fallback: tflite-runtime)
+msgpack                   # used by arduino/router_bridge.py (Bridge client)

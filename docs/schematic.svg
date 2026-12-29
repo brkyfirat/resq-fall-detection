@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="1305" viewBox="0 0 680 870">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.t{font-size:14px;fill:#222}.ts{font-size:12px;fill:#555}.th{font-size:14px;font-weight:bold;fill:#222}
+.gray rect{fill:#EFEFEF;stroke:#5E5E5E}.gray .th{fill:#444}.gray .ts{fill:#5E5E5E}
+.teal rect{fill:#E1F5EE;stroke:#0F6E56}.teal .th{fill:#085041}.teal .ts{fill:#0F6E56}
+.purple rect{fill:#EEEDFE;stroke:#534AB7}.purple .th{fill:#3C3489}.purple .ts{fill:#534AB7}
+.coral rect{fill:#FAECE7;stroke:#993C1D}.coral .th{fill:#712B13}.coral .ts{fill:#993C1D}
+.amber rect{fill:#FAEEDA;stroke:#854F0B}.amber .th{fill:#633806}.amber .ts{fill:#854F0B}
+.sig{stroke:#333;stroke-width:1.5;fill:none}.res{stroke:#333;stroke-width:1.5;fill:none}
+</style>
+<rect width="680" height="870" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker></defs>
+<g class="gray"><rect x="40" y="40" width="150" height="50" rx="6"/><text class="th" x="115" y="62" text-anchor="middle">Adaptör</text><text class="ts" x="115" y="80" text-anchor="middle">5V 3A USB-C PD</text></g>
+<g class="gray"><rect x="250" y="40" width="170" height="50" rx="6"/><text class="th" x="335" y="62" text-anchor="middle">Orico USB-C hub</text><text class="ts" x="335" y="80" text-anchor="middle">PD giriş + USB-A</text></g>
+<g class="gray"><rect x="480" y="40" width="160" height="50" rx="6"/><text class="th" x="560" y="62" text-anchor="middle">Rapoo C260</text><text class="ts" x="560" y="80" text-anchor="middle">USB kamera (oto. bulunur)</text></g>
+<line x1="190" y1="65" x2="246" y2="65" stroke="#E24B4A" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="480" y1="65" x2="424" y2="65" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M335 90 V115 H120 V136" fill="none" stroke="#E24B4A" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="ts" x="132" y="108">USB-C (güç + veri)</text>
+<g class="teal"><rect x="40" y="140" width="160" height="660" rx="12"/>
+<text class="th" x="120" y="168" text-anchor="middle">Arduino UNO Q</text>
+<text class="ts" x="120" y="188" text-anchor="middle">MCU: STM32U585</text>
+<text class="ts" x="120" y="206" text-anchor="middle">Linux: MoveNet AI</text>
+<text class="ts" x="192" y="244" text-anchor="end">5V</text><text class="ts" x="192" y="274" text-anchor="end">3V3</text>
+<text class="ts" x="192" y="304" text-anchor="end">GND</text><text class="ts" x="192" y="344" text-anchor="end">D0 / RX</text>
+<text class="ts" x="192" y="384" text-anchor="end">D1 / TX</text><text class="ts" x="192" y="514" text-anchor="end">D2</text>
+<text class="ts" x="192" y="604" text-anchor="end">D3</text><text class="ts" x="192" y="724" text-anchor="end">D5</text>
+<text class="ts" x="192" y="784" text-anchor="end">D9</text></g>
+<line x1="200" y1="240" x2="240" y2="240" stroke="#E24B4A" stroke-width="1.5"/><line x1="240" y1="233" x2="240" y2="247" stroke="#E24B4A" stroke-width="2"/><text class="ts" x="247" y="244">+5V</text>
+<line x1="200" y1="270" x2="240" y2="270" stroke="#BA7517" stroke-width="1.5"/><line x1="240" y1="263" x2="240" y2="277" stroke="#BA7517" stroke-width="2"/><text class="ts" x="247" y="274">+3V3</text>
+<g stroke="#878787" stroke-width="1.5"><line x1="200" y1="300" x2="240" y2="300"/><line x1="240" y1="300" x2="240" y2="308"/><line x1="231" y1="308" x2="249" y2="308"/><line x1="234" y1="312" x2="246" y2="312"/><line x1="237" y1="316" x2="243" y2="316"/></g>
+<g class="purple"><rect x="330" y="300" width="150" height="130" rx="6"/>
+<text class="th" x="405" y="322" text-anchor="middle">DFPlayer Mini</text>
+<text class="ts" x="338" y="344">TX</text><text class="ts" x="338" y="384">RX</text>
+<text class="ts" x="472" y="344" text-anchor="end">SPK1</text><text class="ts" x="472" y="384" text-anchor="end">SPK2</text>
+<text class="ts" x="405" y="416" text-anchor="middle">microSD /mp3/</text></g>
+<line class="sig" x1="200" y1="340" x2="330" y2="340"/><line class="sig" x1="200" y1="380" x2="250" y2="380"/>
+<rect class="res" x="250" y="374" width="40" height="12" rx="2"/><text class="ts" x="270" y="368" text-anchor="middle">1kΩ</text>
+<line class="sig" x1="290" y1="380" x2="330" y2="380"/>
+<line x1="405" y1="300" x2="405" y2="282" stroke="#E24B4A" stroke-width="1.5"/><line x1="397" y1="282" x2="413" y2="282" stroke="#E24B4A" stroke-width="2"/><text class="ts" x="405" y="273" text-anchor="middle">VCC → +5V</text>
+<g stroke="#878787" stroke-width="1.5"><line x1="405" y1="430" x2="405" y2="440"/><line x1="396" y1="440" x2="414" y2="440"/><line x1="399" y1="444" x2="411" y2="444"/><line x1="402" y1="448" x2="408" y2="448"/></g><text class="ts" x="420" y="448">GND</text>
+<g class="gray"><rect x="540" y="320" width="100" height="80" rx="6"/><text class="th" x="590" y="354" text-anchor="middle">Hoparlör</text><text class="ts" x="590" y="374" text-anchor="middle">8Ω 3W</text></g>
+<line class="sig" x1="480" y1="340" x2="540" y2="340"/><line class="sig" x1="480" y1="380" x2="540" y2="380"/>
+<g class="coral"><rect x="470" y="460" width="170" height="190" rx="6"/>
+<text class="th" x="555" y="482" text-anchor="middle">433 MHz alıcı (RX480E)</text>
+<text class="ts" x="478" y="514">D0 (C tuşu)</text><text class="ts" x="478" y="604">D3 (B tuşu)</text>
+<text class="ts" x="555" y="552" text-anchor="middle">inching modu, öğrenmeli</text>
+<text class="ts" x="555" y="570" text-anchor="middle">D1, D2, VT boş</text></g>
+<line x1="590" y1="460" x2="590" y2="442" stroke="#BA7517" stroke-width="1.5"/><line x1="582" y1="442" x2="598" y2="442" stroke="#BA7517" stroke-width="2"/><text class="ts" x="590" y="433" text-anchor="middle">+V → +3V3</text>
+<g stroke="#878787" stroke-width="1.5"><line x1="590" y1="650" x2="590" y2="660"/><line x1="581" y1="660" x2="599" y2="660"/><line x1="584" y1="664" x2="596" y2="664"/><line x1="587" y1="668" x2="593" y2="668"/></g><text class="ts" x="605" y="668">GND</text>
+<line class="sig" x1="200" y1="510" x2="470" y2="510"/>
+<text class="ts" x="212" y="502">İyiyim (C) — doğrudan, dirençsiz</text>
+<line class="sig" x1="200" y1="600" x2="470" y2="600"/>
+<text class="ts" x="212" y="592">Yardım (B) — doğrudan, dirençsiz</text>
+<g class="amber"><rect x="470" y="690" width="170" height="60" rx="6"/><text class="th" x="555" y="710" text-anchor="middle">Buzzer modülü</text><text class="ts" x="478" y="736">I/O</text></g>
+<line class="sig" x1="200" y1="720" x2="470" y2="720"/>
+<line x1="560" y1="750" x2="560" y2="768" stroke="#BA7517" stroke-width="1.5"/><line x1="552" y1="768" x2="568" y2="768" stroke="#BA7517" stroke-width="2"/><text class="ts" x="560" y="784" text-anchor="middle">VCC → +3V3</text>
+<g stroke="#878787" stroke-width="1.5"><line x1="620" y1="750" x2="620" y2="760"/><line x1="611" y1="760" x2="629" y2="760"/><line x1="614" y1="764" x2="626" y2="764"/><line x1="617" y1="768" x2="623" y2="768"/></g>
+<line class="sig" x1="200" y1="780" x2="250" y2="780"/><polygon points="250,770 250,790 268,780" fill="#639922" stroke="#3B6D11"/>
+<line x1="269" y1="770" x2="269" y2="790" stroke="#3B6D11" stroke-width="2"/><line class="sig" x1="269" y1="780" x2="300" y2="780"/>
+<rect class="res" x="300" y="774" width="40" height="12" rx="2"/><text class="ts" x="320" y="767" text-anchor="middle">330Ω</text>
+<line class="sig" x1="340" y1="780" x2="380" y2="780"/>
+<g stroke="#878787" stroke-width="1.5"><line x1="380" y1="780" x2="380" y2="788"/><line x1="371" y1="788" x2="389" y2="788"/><line x1="374" y1="792" x2="386" y2="792"/><line x1="377" y1="796" x2="383" y2="796"/></g>
+<text class="ts" x="259" y="810" text-anchor="middle">Yeşil LED</text>
+<line x1="40" y1="840" x2="70" y2="840" stroke="#E24B4A" stroke-width="2"/><text class="ts" x="78" y="844">+5V</text>
+<line x1="150" y1="840" x2="180" y2="840" stroke="#BA7517" stroke-width="2"/><text class="ts" x="188" y="844">+3V3</text>
+<line x1="270" y1="840" x2="300" y2="840" stroke="#878787" stroke-width="2"/><text class="ts" x="308" y="844">GND (hepsi ortak)</text>
+<line x1="450" y1="840" x2="480" y2="840" stroke="#333" stroke-width="2"/><text class="ts" x="488" y="844">Sinyal</text>
+</svg>

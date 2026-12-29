@@ -1,0 +1,20 @@
+# Autostart ResQ on boot (no laptop needed for the demo).
+# Camera is found automatically by name; add --cam N to ExecStart only to force a device.
+# Also set the ResQ app to "Run at startup" in App Lab so the MCU sketch starts too.
+#   sudo cp resq.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now resq
+#   journalctl -u resq -f        # live log
+[Unit]
+Description=ResQ fall detection
+After=network.target arduino-router.service
+
+[Service]
+User=arduino
+WorkingDirectory=/home/arduino/resq
+ExecStart=/home/arduino/.venv/bin/python /home/arduino/resq/resq_main.py --view
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

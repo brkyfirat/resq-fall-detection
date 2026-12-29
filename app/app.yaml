@@ -1,0 +1,5 @@
+name: ResQ
+description: MCU side of ResQ (remote, DFPlayer, buzzer, LED). Vision runs in ~/resq on Linux.
+ports: []
+bricks: []
+icon: 🆘
